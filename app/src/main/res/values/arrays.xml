@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="frutas_array">
+        <item>Manzana</item>
+        <item>Banana</item>
+        <item>Naranja</item>
+        <item>Uvas</item>
+    </string-array>
+
+    <string-array name="frutas_descripciones">
+        <item>Una fruta roja y crujiente, rica en fibra y vitamina C.</item>
+        <item>Fruta amarilla, energética y suave; buena fuente de potasio.</item>
+        <item>Fruta cítrica anaranjada, refrescante y llena de vitamina C.</item>
+        <item>Pequeñas frutas en racimo, jugosas y dulces, ricas en antioxidantes.</item>
+    </string-array>
+
+    <string-array name="frutas_drawables">
+        <item>fruit_apple</item>
+        <item>fruit_banana</item>
+        <item>fruit_orange</item>
+        <item>fruit_grape</item>
+    </string-array>
+</resources>
+

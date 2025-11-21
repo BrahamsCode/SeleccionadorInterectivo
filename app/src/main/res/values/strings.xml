@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SeleccionadorFrutas</string>
+    <string name="app_title">Selecciona una fruta</string>
+    <string name="btn_show">Mostrar selección</string>
+    <string name="desc_placeholder">Selecciona una fruta del menú para ver su descripción.</string>
+</resources>
+
